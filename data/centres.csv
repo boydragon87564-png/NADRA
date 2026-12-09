@@ -1,0 +1,7 @@
+
+Centre_ID,Centre_Name,City,Service_Name,Service_Status,Active_Counters,Available_Staff,Queue_Count,Estimated_Wait,Last_Updated
+C001,Centre A,Karachi,CNIC Renewal,Available,4,6,12,25 minutes,2026-12-09 09:00
+C001,Centre A,Karachi,B-Form,Available,2,3,8,15 minutes,2026-12-09 09:00
+C002,Centre B,Hyderabad,CNIC Renewal,Available,3,4,18,40 minutes,2026-12-09 09:00
+C002,Centre B,Hyderabad,FRC,Unavailable,0,0,0,N/A,2026-12-09 09:00
+C003,Centre C,Jamshoro,B-Form,Available,2,2,5,10 minutes,2026-12-09 09:00

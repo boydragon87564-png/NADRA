@@ -1,0 +1,6 @@
+Test ID,Test Area,Test Description,Expected Result,Actual Result,Status
+1,Dashboard,Check dashboard statistics and records,Statistics and sample records display correctly,Working correctly,PASS
+2,Service Search,Search for CNIC Renewal availability,Matching service information appears,Working correctly,PASS
+3,Centre Directory,View NADRA sample centre information,Centre details display correctly,Working correctly,PASS
+4,AI Assistant,Recognize user service requests,Correct service is identified,6 out of 7 test cases passed,PARTIAL
+5,Conversation Memory,Understand city in a follow-up message,Assistant remembers the pending service,Working correctly,PASS
